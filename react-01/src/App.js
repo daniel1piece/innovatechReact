@@ -2,6 +2,9 @@ import logo from './logo.svg';
 import './App.css';
 import Saludo from './components/Saludo';
 import FotoPerfil from './components/FotoPerfil';
+import Estudiante from './components/Estudiante';
+import Producto from './components/Producto';
+import AvatarUsuario from './components/Avatar';
 
 function App() {
   return (
@@ -24,6 +27,19 @@ function App() {
       <FotoPerfil 
         url={"https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Quercus_robur.jpg/250px-Quercus_robur.jpg"} 
         width={100}
+      />
+      <Estudiante 
+        nombre={'Marlon Peña'} 
+        edad={32} 
+        curso={'React Library'} 
+      />
+      <Producto
+        nombre={'HP Laptop'}
+        precio={500}
+      />
+      <AvatarUsuario
+        urlImage={"https://ionicframework.com/docs/img/demos/avatar.svg"}
+        name={"Marlon P."}
       />
     </div>
   );
